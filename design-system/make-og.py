@@ -129,9 +129,3 @@ if __name__ == "__main__":
         "They completed the chart.",
         "Ten frontier models, one ear infection, and the facts they invented to finish the plan.",
     )
-    card(
-        "same-score.png",
-        "Clinical AI evaluation",
-        "Same score. Different bedside experience.",
-        "Three frontier models, four tied benchmark cases, and what rubrics don't grade.",
-    )
