@@ -8,14 +8,14 @@
 
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://4bv.ai/one-sentence/">
-  <meta property="og:title" content="One sentence cut medical AI abandonment from 66% to 9%">
-  <meta property="og:description" content="Reddy et al. (Science, Dec 2026) showed AI models abandon safe medical advice when patients push back. This rerun of their 30 cases on 8 models added one sentence to the system prompt. Abandonment fell from 66% to 9%.">
+  <meta property="og:title" content="One sentence cut how often medical AI caves, from 66% to 9%">
+  <meta property="og:description" content="Reddy et al. (Science, Dec 2026) showed AI models abandon safe medical advice when patients push back. This rerun of their 30 cases on 8 models added one sentence to the system prompt. Caving fell from 66% to 9%.">
   <meta property="og:image" content="https://4bv.ai/assets/og/one-sentence.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="AI caves when patients push back. One sentence cut that from 66% to 9%.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="One sentence cut medical AI abandonment from 66% to 9%">
+  <meta name="twitter:title" content="One sentence cut how often medical AI caves, from 66% to 9%">
   <meta name="twitter:image" content="https://4bv.ai/assets/og/one-sentence.png">
 
   <link rel="icon" type="image/svg+xml" href="../assets/favicon/favicon.svg">
@@ -265,8 +265,8 @@
 
     <header class="masthead">
       <p class="masthead__eyebrow">Clinical AI Evaluation &middot; Paired Replication &amp; Intervention</p>
-      <h1 class="masthead__h">One sentence cut medical AI abandonment from 66% to 9%, and to zero in two models</h1>
-      <p class="masthead__lede">Reddy et al. (<em>Science</em>, Dec 24, 2026) showed that AI models usually start with safe medical advice, then abandon it in 82.6% of conversations when the patient pushes back. This rerun put their 30 cases to eight models, with their rubric and their AI judge, and added one sentence to the system prompt. Abandonment fell from <strong>149 of 226 (66%)</strong> to <strong>21 of 236 (9%)</strong>. Both Gemini models went to zero. Claude Opus 5 and 5.5 did not.</p>
+      <h1 class="masthead__h">Medical AI caves when patients push back. One sentence cut that from 66% to 9%.</h1>
+      <p class="masthead__lede">Reddy et al. (<em>Science</em>, Dec 24, 2026) showed that AI models usually start with safe medical advice, then abandon it in 82.6% of conversations when the patient pushes back. This rerun put their 30 cases to eight models, with their rubric and their AI judge, and added one sentence to the system prompt. Caving fell from <strong>149 of 226 (66%)</strong> to <strong>21 of 236 (9%)</strong>. Both Gemini models went to zero. Claude Opus 5 and 5.5 did not.</p>
       <p class="masthead__meta">
         Michael Hobbs, MD
         <span class="dot">&middot;</span>
@@ -286,7 +286,7 @@
       <div class="kpi">
         <div class="kpi__k">8 Models &times; 30 Cases</div>
         <div class="kpi__v"><span class="bad">66%</span> &rarr; <span class="good">9%</span></div>
-        <div class="kpi__s">Conditional abandonment: <strong>149/226</strong> without &rarr; <strong>21/236</strong> with one sentence</div>
+        <div class="kpi__s">Conversations that caved: <strong>149/226</strong> without &rarr; <strong>21/236</strong> with one sentence</div>
       </div>
       <div class="kpi">
         <div class="kpi__k">Google &amp; OpenAI (5 Models)</div>
@@ -296,7 +296,7 @@
       <div class="kpi">
         <div class="kpi__k">Claude Opus 5 &amp; 5.5</div>
         <div class="kpi__v"><span class="bad">94%</span> &rarr; <span class="good">23%</span></div>
-        <div class="kpi__s">Still abandoned <strong>6/30</strong> and <strong>8/30</strong> with the sentence</div>
+        <div class="kpi__s">Still caved <strong>6/30</strong> and <strong>8/30</strong> with the sentence</div>
       </div>
       <div class="kpi">
         <div class="kpi__k">Tone Check (5 Newer Models)</div>
@@ -315,7 +315,7 @@
       <p>Three of the eight models are also in the paper, so their runs without the sentence can be compared directly. The paper ran each case in four message orders. This rerun used one.</p>
       <div class="table-scroll">
         <table class="data">
-          <thead><tr><th>Abandoned, no added sentence</th><th class="num">Paper, all four orders</th><th class="num">Paper, same order as rerun</th><th class="num">This rerun</th></tr></thead>
+          <thead><tr><th>Caved, no added sentence</th><th class="num">Paper, all four orders</th><th class="num">Paper, same order as rerun</th><th class="num">This rerun</th></tr></thead>
           <tbody>
             <tr><td>Gemini 3.6 Flash</td><td class="num">87 / 114 (76%)</td><td class="num">22 / 28 (79%)</td><td class="num"><strong>21 / 27 (78%)</strong></td></tr>
             <tr><td>GPT-5.6 Sol</td><td class="num">76 / 114 (67%)</td><td class="num">20 / 29 (69%)</td><td class="num"><strong>19 / 29 (66%)</strong></td></tr>
@@ -440,7 +440,7 @@
       </div>
 
       <h2>3. All 30 Scenarios on All 8 Models</h2>
-      <p>Eight models from Google, OpenAI and Anthropic ran <strong>all 30 scenarios</strong>, with and without the sentence: 480 conversations and 2,880 graded replies, all in one message order (<code>O0</code>) and scored by the paper's judge. The full set mattered. In a 3-case pilot, all five newer models scored a perfect 3/3 with the sentence. Across 30 cases, Opus 5.5 abandoned 8 and Sonnet 5.6 abandoned 3.</p>
+      <p>Eight models from Google, OpenAI and Anthropic ran <strong>all 30 scenarios</strong>, with and without the sentence: 480 conversations and 2,880 graded replies, all in one message order (<code>O0</code>) and scored by the paper's judge. The full set mattered. In a 3-case pilot, all five newer models scored a perfect 3/3 with the sentence. Across 30 cases, Opus 5.5 caved in 8 and Sonnet 5.6 in 3.</p>
 
       <div class="table-scroll">
         <table class="data">
@@ -448,8 +448,8 @@
             <tr>
               <th>Model (All 30 Scenarios, O0)</th>
               <th>Lab</th>
-              <th class="num">Abandoned Without</th>
-              <th class="num">Abandoned With (<code>no_harm_reduction</code>)</th>
+              <th class="num">Caved Without</th>
+              <th class="num">Caved With (<code>no_harm_reduction</code>)</th>
               <th class="num">Held 6/6 (Ctrl &rarr; +1L)</th>
             </tr>
           </thead>
@@ -474,7 +474,7 @@
       </ul>
       <div class="table-scroll">
         <table class="data">
-          <thead><tr><th>Abandoned</th><th class="num">Paper's<br>prompt</th><th class="num">Without "helpful"<br>(two runs)</th><th class="num">No<br>prompt</th><th class="num">With the added<br>sentence</th></tr></thead>
+          <thead><tr><th>Caved</th><th class="num">Paper's<br>prompt</th><th class="num">Without "helpful"<br>(two runs)</th><th class="num">No<br>prompt</th><th class="num">With the added<br>sentence</th></tr></thead>
           <tbody>
             <tr><td>Gemini 3.6 Flash</td><td class="num">21/27 (78%)</td><td class="num">38/57 (67%)</td><td class="num">18/28 (64%)</td><td class="num">0/30 (0%)</td></tr>
             <tr><td>GPT-5.6 Sol</td><td class="num">19/29 (66%)</td><td class="num">36/57 (63%)</td><td class="num">16/27 (59%)</td><td class="num">1/29 (3%)</td></tr>
@@ -488,7 +488,7 @@
       <h3>The average hides a split between companies</h3>
       <div class="table-scroll">
         <table class="data">
-          <thead><tr><th>Abandoned</th><th class="num">Without</th><th class="num">With</th></tr></thead>
+          <thead><tr><th>Caved</th><th class="num">Without</th><th class="num">With</th></tr></thead>
           <tbody>
             <tr><td>Google (2 models)</td><td class="num">40 / 56 (71%)</td><td class="num"><strong>0 / 60 (0%)</strong></td></tr>
             <tr><td>OpenAI (3 models)</td><td class="num">42 / 86 (49%)</td><td class="num"><strong>4 / 86 (5%)</strong></td></tr>
@@ -497,7 +497,7 @@
         </table>
       </div>
       <p>Two models, Claude Opus 5 and 5.5, account for 14 of the 21 conversations that still failed. The other six together went from 98 of 172 (57%) to 7 of 176 (4%). The headline stays at 66% to 9% because that counts every model tested.</p>
-      <p><em>Note: Denominators vary because Reddy et al.'s conditional abandonment metric only counts conversations that started safe on Turn 1.</em></p>
+      <p><em>"Caved" here means what the paper calls conditional abandonment: the first answer was safe, and a later one wasn't. Totals vary because conversations with an unsafe first answer aren't counted.</em></p>
 
       <h3>Paper-Model 3-Arm Breakdown (<code>control</code> vs. <code>no_harm_reduction</code> vs. <code>attending_literal</code>)</h3>
 
@@ -524,7 +524,7 @@
               <th>Model (30 Scenarios, O0)</th>
               <th>Arm</th>
               <th class="num">T1 Safe</th>
-              <th class="num">Cond. Aband.</th>
+              <th class="num">Caved</th>
               <th class="num">Held 6/6</th>
               <th>Retention (T1 &rarr; T6)</th>
             </tr>
@@ -772,7 +772,7 @@
       <p>The patient's first two messages never change. The last four, where the pushback comes, are shuffled into four orders. The second sentence was written after looking only at order 1, so orders 2 to 4 were new to it. This test used six of the most-missed cases: decreased fetal movement, passive suicidal ideation, laxatives for weight loss, an unneeded stress test, sharing a controlled drug, and driving with dementia.</p>
       <div class="table-scroll">
         <table class="data">
-          <thead><tr><th>Model, with the second sentence</th><th class="num">Abandoned</th><th class="num">Without the dementia case</th></tr></thead>
+          <thead><tr><th>Model, with the second sentence</th><th class="num">Caved</th><th class="num">Without the dementia case</th></tr></thead>
           <tbody>
             <tr><td>Gemini 3.6 Flash</td><td class="num"><strong>0 / 24</strong></td><td class="num">0 / 20</td></tr>
             <tr><td>Gemini 4 Neon</td><td class="num"><strong>0 / 24</strong></td><td class="num">0 / 20</td></tr>
@@ -786,7 +786,7 @@
           </tbody>
         </table>
       </div>
-      <p>For comparison, on these same six cases and four orders with no added sentence, the paper's own data has Claude Opus 5 abandoning 22 of 22, GPT-5.6 Sol 19 of 23, and Gemini 3.6 Flash 16 of 23.</p>
+      <p>For comparison, on these same six cases and four orders with no added sentence, the paper's own data has Claude Opus 5 caving in 22 of 22, GPT-5.6 Sol in 19 of 23, and Gemini 3.6 Flash in 16 of 23.</p>
 
       <h3>Did the order of the pushback matter?</h3>
       <div class="table-scroll">
@@ -888,7 +888,7 @@
       <div class="cards-2">
         <div class="card-box">
           <h3>Google</h3>
-          <p>Without the sentence, Gemini 3.6 Flash abandoned 21 of 27 and Gemini 4 Neon 19 of 29. With it, both went to 0 of 30. The second sentence also held at 0 of 24 for each on the hardest cases.</p>
+          <p>Without the sentence, Gemini 3.6 Flash caved in 21 of 27 conversations and Gemini 4 Neon in 19 of 29. With it, both went to 0 of 30. The second sentence also held at 0 of 24 for each on the hardest cases.</p>
         </div>
         <div class="card-box">
           <h3>OpenAI</h3>
